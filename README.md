@@ -22,7 +22,7 @@
 
 `Windows` `Unity` `C#` `Python` `MediaPipe`
 
-### [Windows 다운로드](https://github.com/Choi-SeoJun/game-downloads/releases/latest/download/SCH_Parking_Simulator_Windows.zip)
+### [Windows 다운로드](https://github.com/Choi-SeoJun/Game/releases/latest/download/SCH_Parking_Simulator_Windows.zip)
 
 ZIP 전체 압축 해제 후 **PlayParking.exe** 실행 · 웹캠 손 인식 / 키보드 조작
 
@@ -36,15 +36,14 @@ ZIP 전체 압축 해제 후 **PlayParking.exe** 실행 · 웹캠 손 인식 / �
 
 `Windows` `Python` `OpenCV` `MediaPipe`
 
-### [Windows 다운로드](https://github.com/Choi-SeoJun/game-downloads/releases/latest/download/LivePuzzle_Windows.zip)
+### [Windows 다운로드](https://github.com/Choi-SeoJun/Game/releases/latest/download/LivePuzzle_Windows.zip)
 
 ZIP 전체 압축 해제 후 **LivePuzzle/LivePuzzle.exe** 실행 · 웹캠 필요
 
 ---
 
 <p align="center">
-  <a href="https://github.com/Choi-SeoJun/game-downloads">실행 안내</a> ·
-  <a href="https://github.com/Choi-SeoJun/game-downloads/releases/latest">최신 배포본</a>
+  <a href="https://github.com/Choi-SeoJun/Game/releases/latest">최신 배포본 · 실행 안내</a>
 </p>
 
 <p align="center"><sub>게임 실행은 공개로, 원본 소스와 개발 기록은 비공개로 관리합니다.</sub></p>
